@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+<link rel="stylesheet" href="_ds/modernist-6bb9a071-f466-455e-9d1e-5ecda0d3a477/styles.css">
+<style>
+html,body{margin:0;padding:0;background:#0B0C10;}
+a{color:#E0A458;text-decoration:none;}
+a:hover{color:#F0C288;}
+</style>
+</helmet>
+<x-import component-from-global-scope="deck-stage" from="./deck-stage.js" width="1920" height="1080" hint-size="100%,100%">
+
+<section data-label="01 Титул" data-screen-label="01" data-speaker-notes="Открытие. Представиться, назвать курс и ритм: пятнадцать вторников." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:120px 120px 120px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail1 }}</div>
+  <p style="margin:0 0 40px;font-size:26px;letter-spacing:0.18em;text-transform:uppercase;color:#E0A458">ПРОД-01 · 2026-09-01</p>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:112px;line-height:1.0;letter-spacing:-0.02em;max-width:1500px">Введение в продюсирование</h1>
+  <p style="margin:44px 0 0;font-family:'Source Serif 4',Cambria,serif;font-size:38px;line-height:1.22;color:#E0A458;max-width:1400px">Кто такой продюсер и кто такой геймдизайнер. Как эта работа устроена изнутри</p>
+  <p style="margin:56px 0 0;font-size:30px;color:#F2EFE9">МФТИ · магистратура · осенний семестр 2026</p>
+  <p style="margin:16px 0 0;font-size:26px;color:#9AA0AB;font-style:italic">(15 занятий по вторникам, 1 сентября — 8 декабря)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>О чём курс · 6 мин</span><span>01</span></div>
+</section>
+
+<section data-label="02 Программа семестра" data-screen-label="02" data-speaker-notes="Шесть блоков — назвать их именами, не читать вслух все пункты." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail1 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Программа семестра</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">шесть блоков, пятнадцать занятий</p>
+  <ul style="list-style:none;margin:54px 0 0;padding:0;display:flex;flex-direction:column;gap:26px;font-size:32px;line-height:1.28;max-width:1520px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>поле: рынок, компании, монетизация, аудитория, экономика проекта</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>продукт: концепция и дизайн-документ</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>люди: руководитель, конфликт, команда, структура студии</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>инструменты: ИИ в управлении проектами, Agile</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>выход: издательство, дистрибуция, инвестиции, питч</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>вы сами: трудоустройство, жизненный цикл студии</span></li>
+  </ul>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>О чём курс · 6 мин</span><span>02</span></div>
+</section>
+
+<section data-label="03 Пятнадцать вторников" data-screen-label="03" data-speaker-notes="Календарь по месяцам. Сказать, что программа гибкая." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail1 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Пятнадцать вторников</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">1 сентября — 8 декабря, экзамен в конце</p>
+  <ul style="list-style:none;margin:58px 0 0;padding:0;display:flex;flex-direction:column;gap:34px;font-size:32px;line-height:1.28;max-width:1560px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>сентябрь: профессия · рынок · компании · монетизация · аудитория</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>октябрь: экономика проекта · диздок · руководитель · конфликт</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>ноябрь: команда и студия · ИИ в управлении · издательство · инвестиции</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:12px;height:12px;background:#E0A458;margin-top:15px"></span><span>декабрь: трудоустройство · жизненный цикл студии и итоги</span></li>
+  </ul>
+  <p style="margin:44px 0 0;font-size:26px;line-height:1.3;color:#9AA0AB;font-style:italic;max-width:1300px">(программа может меняться под аудиторию — скажите, чего не хватает)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>О чём курс · 6 мин</span><span>03</span></div>
+</section>
+
+<section data-label="04 Расскажите о себе" data-screen-label="04" data-speaker-notes="10 минут. Держать по 30 секунд, мягко останавливать." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:120px 120px 96px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail2 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:76px;line-height:1.04;letter-spacing:-0.015em">Расскажите о себе</h1>
+  <p style="margin:24px 0 0;font-size:32px;line-height:1.3;color:#E0A458">30 секунд на человека</p>
+  <ul style="list-style:none;margin:76px 0 0;padding:0;display:flex;flex-direction:column;gap:38px;font-size:40px;line-height:1.2;max-width:1400px">
+    <li style="display:flex;gap:30px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:20px"></span><span>как зовут</span></li>
+    <li style="display:flex;gap:30px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:20px"></span><span>чем занимаетесь сейчас</span></li>
+    <li style="display:flex;gap:30px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:20px"></span><span>чем хотите заниматься в геймдеве</span></li>
+    <li style="display:flex;gap:30px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:20px"></span><span>чего ждёте от курса</span></li>
+  </ul>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Расскажите о себе · 10 мин</span><span>04</span></div>
+</section>
+
+<section data-label="05 Кто такой продюсер" data-screen-label="05" data-speaker-notes="Три работы под одним словом. Спросить, кто видел вакансии продюсера." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail3 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Кто такой продюсер</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">одно слово — три разные работы</p>
+  <ul style="list-style:none;margin:66px 0 0;padding:0;display:flex;flex-direction:column;gap:44px;font-size:36px;line-height:1.24;max-width:1500px">
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:18px"></span><span>в студии: чтобы игра вышла — объём, сроки, люди, бюджет</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:18px"></span><span>у издателя: ведёт чужой проект — вехи, приёмка, переговоры</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:18px"></span><span>исполнительный: отвечает за портфель и за деньги</span></li>
+  </ul>
+  <p style="margin:52px 0 0;font-size:26px;line-height:1.3;color:#9AA0AB;font-style:italic;max-width:1300px">(увидели вакансию «продюсер» — сначала спросите, какая из трёх)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Три разные профессии под одним словом · 11 мин</span><span>05</span></div>
+</section>
+
+<section data-label="06 Кого с ним путают" data-screen-label="06" data-speaker-notes="Продакт, проджект. Размер студии решает, один это человек или трое." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail3 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Кого с ним путают</h1>
+  <ul style="list-style:none;margin:64px 0 0;padding:0;display:flex;flex-direction:column;gap:42px;font-size:34px;line-height:1.26;max-width:1540px">
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>продакт — чтобы игра зарабатывала: метрики, монетизация, аудитория</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>проджект — чтобы процесс шёл: кто чем занят, что блокирует, где риск</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>в студии из пяти человек это один человек, и это нормально</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>в студии из ста — разные люди, и путать их дорого</span></li>
+  </ul>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Три разные профессии под одним словом · 11 мин</span><span>06</span></div>
+</section>
+
+<section data-label="07 Разные вопросы" data-screen-label="07" data-speaker-notes="Не уровни иерархии, а разные вопросы. Продукт продюсера — решения о том, чего не делать." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail4 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em;max-width:1400px">Разные вопросы, а не разные уровни</h1>
+  <ul style="list-style:none;margin:64px 0 0;padding:0;display:flex;flex-direction:column;gap:42px;font-size:34px;line-height:1.26;max-width:1520px">
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>геймдизайнер: что игрок делает и что при этом чувствует</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>продюсер: выйдет ли это и в каком объёме</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>продукт геймдизайнера — правила, механики, документация</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>продукт продюсера — решения о том, чего не делать</span></li>
+  </ul>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Геймдизайнер и продюсер хотят разного · 9 мин</span><span>07</span></div>
+</section>
+
+<section data-label="08 Фичекат" data-screen-label="08" data-speaker-notes="Главный пример разницы. Спросить у аудитории, что бы они срезали." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail4 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Фичекат</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">место, где разница видна лучше всего</p>
+  <ul style="list-style:none;margin:66px 0 0;padding:0;display:flex;flex-direction:column;gap:44px;font-size:36px;line-height:1.24;max-width:1500px">
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:18px"></span><span>всегда есть аргумент подождать ещё один спринт</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:18px"></span><span>лучшее время для фичеката — вчера</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:18px"></span><span>режешь — портишь отношения; не режешь — срываешь релиз</span></li>
+  </ul>
+  <p style="margin:52px 0 0;font-size:26px;line-height:1.3;color:#9AA0AB;font-style:italic;max-width:1300px">(продюсер не начальник геймдизайнера, это разные функции)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Геймдизайнер и продюсер хотят разного · 9 мин</span><span>08</span></div>
+</section>
+
+<section data-label="09 Чьё это решение — сетка" data-screen-label="09" data-speaker-notes="Упражнение: 5 минут в группах, 3 на разбор. Ответы не давать заранее." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:88px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail5 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Чьё это решение</h1>
+  <p style="margin:18px 0 0;font-size:30px;line-height:1.3;color:#E0A458">геймдизайнер, продюсер, продакт или общее — и почему</p>
+  <div style="margin-top:52px;display:grid;grid-template-columns:repeat(3,1fr);gap:26px">
+    <div style="border:2px solid #2E323C;background:#171A21;padding:40px 36px 44px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between">
+      <span style="font-family:'Source Serif 4',Cambria,serif;font-size:30px;color:#E0A458">01</span>
+      <span style="font-size:34px;line-height:1.24">урезать врагов с двенадцати типов до пяти</span>
+    </div>
+    <div style="border:2px solid #2E323C;background:#171A21;padding:40px 36px 44px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between">
+      <span style="font-family:'Source Serif 4',Cambria,serif;font-size:30px;color:#E0A458">02</span>
+      <span style="font-size:34px;line-height:1.24">сдвинуть релиз на два месяца</span>
+    </div>
+    <div style="border:2px solid #2E323C;background:#171A21;padding:40px 36px 44px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between">
+      <span style="font-family:'Source Serif 4',Cambria,serif;font-size:30px;color:#E0A458">03</span>
+      <span style="font-size:34px;line-height:1.24">добавить двойной прыжок</span>
+    </div>
+    <div style="border:2px solid #2E323C;background:#171A21;padding:40px 36px 44px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between">
+      <span style="font-family:'Source Serif 4',Cambria,serif;font-size:30px;color:#E0A458">04</span>
+      <span style="font-size:34px;line-height:1.24">поднять цену с 599 до 899</span>
+    </div>
+    <div style="border:2px solid #2E323C;background:#171A21;padding:40px 36px 44px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between">
+      <span style="font-family:'Source Serif 4',Cambria,serif;font-size:30px;color:#E0A458">05</span>
+      <span style="font-size:34px;line-height:1.24">отказаться от русской озвучки</span>
+    </div>
+    <div style="border:2px solid #2E323C;background:#171A21;padding:40px 36px 44px;min-height:250px;display:flex;flex-direction:column;justify-content:space-between">
+      <span style="font-family:'Source Serif 4',Cambria,serif;font-size:30px;color:#E0A458">06</span>
+      <span style="font-size:34px;line-height:1.24">добавить боевой пропуск</span>
+    </div>
+  </div>
+  <p style="margin:38px 0 0;font-size:26px;color:#9AA0AB;font-style:italic">(5 минут в группах, 3 на разбор)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Упражнение: чьё это решение · 8 мин</span><span>09</span></div>
+</section>
+
+<section data-label="10 Хороший продюсер" data-screen-label="10" data-speaker-notes="Пара со слайдом 11. Привычки, а не качества." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail6 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em;color:#E0A458">Хороший продюсер</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">не набор качеств, а набор привычек</p>
+  <div style="margin-top:64px;display:grid;grid-template-columns:1fr 1fr;column-gap:80px;row-gap:44px;font-size:31px;line-height:1.26">
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>дирижёр, а не полководец: не играет за всех, задаёт темп</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>делегирует по-настоящему, без микроменеджмента</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>знает, зачем команда здесь, и умеет это сказать</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>входит в конфликт, а не обходит его</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>знает мотивацию каждого, а не «людей вообще»</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>решает на данных, а не на «я так чувствую»</span></div>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Хороший продюсер и плохой · 7 мин</span><span>10</span></div>
+</section>
+
+<section data-label="11 Плохой продюсер" data-screen-label="11" data-speaker-notes="Зеркало предыдущего слайда. Подчеркнуть: обычно способный человек." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail6 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em;color:#D96C5F">Плохой продюсер</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">не злодей — обычно способный человек, и это самое опасное</p>
+  <div style="margin-top:64px;display:grid;grid-template-columns:1fr 1fr;column-gap:80px;row-gap:44px;font-size:31px;line-height:1.26">
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:16px"></span><span>цель важнее команды</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:16px"></span><span>страх последствий, открытости, тяжёлого разговора</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:16px"></span><span>много действия, мало размышления: всё сразу в работу</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:16px"></span><span>подражает чужому стилю, не понимая, откуда тот взялся</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:16px"></span><span>перфекционизм как способ не принимать решение</span></div>
+    <div style="display:flex;gap:24px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:16px"></span><span>оставил всё на себе: не успел, выгорел, потерял доверие</span></div>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Хороший продюсер и плохой · 7 мин</span><span>11</span></div>
+</section>
+
+<section data-label="12 Ресурс руководителя" data-screen-label="12" data-speaker-notes="Что качает и что истощает. Про отсутствие наказания за ошибку — сказать отдельно." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail6 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Ресурс руководителя</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">он не бесконечен, и им можно управлять</p>
+  <div style="margin-top:60px;display:flex;flex-direction:column;gap:26px;font-size:36px;line-height:1.22;max-width:1560px">
+    <p style="margin:0;display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:18px"></span><span>качает: общие цели, чувство команды, признание побед</span></p>
+    <p style="margin:0;display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:18px"></span><span>качает: право разобрать провал без наказания</span></p>
+    <p style="margin:20px 0 0;display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;border:2px solid #9AA0AB;box-sizing:border-box;margin-top:18px"></span><span>истощает: работа только ради денег и никакого признания</span></p>
+    <p style="margin:0;display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;border:2px solid #9AA0AB;box-sizing:border-box;margin-top:18px"></span><span>истощает: штрафы без объяснения, смена правил без причины</span></p>
+    <p style="margin:0;display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;border:2px solid #9AA0AB;box-sizing:border-box;margin-top:18px"></span><span>истощает: некому задать вопрос</span></p>
+  </div>
+  <p style="margin:44px 0 0;font-size:26px;line-height:1.3;color:#9AA0AB;font-style:italic;max-width:1400px">(отсутствие наказания за ошибку — не мягкость, а условие того, что об ошибках скажут)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Хороший продюсер и плохой · 7 мин</span><span>12</span></div>
+</section>
+
+<section data-label="13 Чем управляют" data-screen-label="13" data-speaker-notes="Кратко: подробно в ноябре. Гибрид — норма геймдева." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail6 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Чем управляют</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1200px">подробно — в ноябре, сейчас про выбор</p>
+  <ul style="list-style:none;margin:60px 0 0;padding:0;display:flex;flex-direction:column;gap:40px;font-size:33px;line-height:1.26;max-width:1560px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>водопад: всё спланировано заранее — когда неизвестного мало</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>agile и scrum: короткие циклы, план меняется — когда неизвестного много</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>kanban: поток задач без спринтов — когда объём непредсказуем</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>в геймдеве почти всегда гибрид: сроки внешние, содержание плывёт</span></li>
+  </ul>
+  <p style="margin:44px 0 0;font-size:26px;line-height:1.3;color:#9AA0AB;font-style:italic;max-width:1400px">(ни одна методика не спасает от того, что вовремя не сказали «не успеваем»)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Хороший продюсер и плохой · 7 мин</span><span>13</span></div>
+</section>
+
+<section data-label="14 Мы создаём — схема" data-screen-label="14" data-speaker-notes="Шесть вопросов одновременно. Показать, что «чем?» выпал из равновесия — так и бывает." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:80px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail7 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Мы создаём</h1>
+  <p style="margin:16px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB">шесть вопросов, которые продюсер держит одновременно</p>
+  <div style="position:relative;margin-top:24px;height:640px">
+    <div style="position:absolute;left:840px;top:320px;transform:translate(-50%,-50%);width:360px;height:360px;border:2px solid #3A3F4A;border-radius:50%"></div>
+    <div style="position:absolute;left:840px;top:320px;transform:translate(-50%,-50%);text-align:center;font-family:'Source Serif 4',Cambria,serif;font-size:50px;line-height:1.1;color:#E0A458">Мы<br>создаём</div>
+    <div style="position:absolute;left:840px;top:70px;transform:translate(-50%,-50%);width:340px;border:2px solid #2E323C;background:#171A21;padding:22px 26px">
+      <p style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-size:34px;color:#E0A458">что?</p>
+      <p style="margin:8px 0 0;font-size:27px;line-height:1.2">какая это игра</p>
+    </div>
+    <div style="position:absolute;left:1420px;top:190px;transform:translate(-50%,-50%);width:360px;border:2px solid #2E323C;background:#171A21;padding:22px 26px">
+      <p style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-size:34px;color:#E0A458">зачем?</p>
+      <p style="margin:8px 0 0;font-size:27px;line-height:1.2">ради чего вообще</p>
+    </div>
+    <div style="position:absolute;left:1420px;top:455px;transform:translate(-50%,-50%);width:360px;border:2px solid #2E323C;background:#171A21;padding:22px 26px">
+      <p style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-size:34px;color:#E0A458">для кого?</p>
+      <p style="margin:8px 0 0;font-size:27px;line-height:1.2">кто в неё играет</p>
+    </div>
+    <div style="position:absolute;left:840px;top:570px;transform:translate(-50%,-50%);width:340px;border:2px solid #2E323C;background:#171A21;padding:22px 26px">
+      <p style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-size:34px;color:#E0A458">с кем?</p>
+      <p style="margin:8px 0 0;font-size:27px;line-height:1.2">какая команда</p>
+    </div>
+    <div style="position:absolute;left:262px;top:455px;transform:translate(-50%,-50%);width:360px;border:2px solid #2E323C;background:#171A21;padding:22px 26px">
+      <p style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-size:34px;color:#E0A458">как?</p>
+      <p style="margin:8px 0 0;font-size:27px;line-height:1.2">каким процессом</p>
+    </div>
+    <div style="position:absolute;left:238px;top:214px;transform:translate(-50%,-50%);width:360px;border:2px solid #E0A458;background:#171A21;padding:22px 26px">
+      <p style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-size:34px;color:#E0A458">чем?</p>
+      <p style="margin:8px 0 0;font-size:27px;line-height:1.2">на какие деньги и какими руками</p>
+    </div>
+  </div>
+  <p style="margin:4px 0 0;font-size:26px;color:#9AA0AB;font-style:italic">(дисбаланс порождает кошмары)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Чего о профессии не рассказывают · 18 мин</span><span>14</span></div>
+</section>
+
+<section data-label="15 Чего не пишут в вакансиях" data-screen-label="15" data-speaker-notes="Ключевой слайд блока. Дать паузу после каждой строки." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail7 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em;max-width:1500px">Чего о профессии не пишут в вакансиях</h1>
+  <ul style="list-style:none;margin:66px 0 0;padding:0;display:flex;flex-direction:column;gap:40px;font-size:33px;line-height:1.26;max-width:1560px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>работа состоит из отказов, и к этому не привыкают</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>решения принимаются на 60% данных — полных не будет</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>проекты умирают не от плохих идей, а от несказанного вовремя</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>последние 10% — это половина работы</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>крань — не героизм, а счёт по ошибке, сделанной полгода назад</span></li>
+  </ul>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Чего о профессии не рассказывают · 18 мин</span><span>15</span></div>
+</section>
+
+<section data-label="16 Худший сигнал" data-screen-label="16" data-speaker-notes="Утверждение. Дать тишину перед третьей строкой." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:120px 120px 96px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail7 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:56px;line-height:1.06;letter-spacing:-0.01em;color:#9AA0AB">Худший сигнал для продюсера</h1>
+  <p style="margin:34px 0 0;font-family:'Source Serif 4',Cambria,serif;font-size:80px;line-height:1.08;letter-spacing:-0.015em;color:#E0A458;max-width:1500px">вам перестали приносить плохие новости</p>
+  <div style="margin-top:76px;display:flex;flex-direction:column;gap:30px;font-size:36px;line-height:1.24;max-width:1500px">
+    <p style="margin:0">это не значит, что всё хорошо</p>
+    <p style="margin:0">это значит, что боятся вашей реакции</p>
+    <p style="margin:0">реакция на одну плохую новость решает, будет ли следующая</p>
+  </div>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Чего о профессии не рассказывают · 18 мин</span><span>16</span></div>
+</section>
+
+<section data-label="17 Почему они здесь" data-screen-label="17" data-speaker-notes="Четыре вопроса про мотивацию. Связать со слайдом 18." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail7 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Почему они здесь</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1300px">в смете команда — это строки. приходят люди не за этим</p>
+  <ul style="list-style:none;margin:64px 0 0;padding:0;display:flex;flex-direction:column;gap:42px;font-size:34px;line-height:1.26;max-width:1560px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>какую потребность человек закрывает работой, а не только зарплатой</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>зачем он пришёл именно в эту компанию</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>считает ли себя её частью и в чём это видно</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>понимает ли, куда растёт — здесь и на рынке</span></li>
+  </ul>
+  <p style="margin:44px 0 0;font-size:26px;line-height:1.3;color:#9AA0AB;font-style:italic;max-width:1400px">(чью причину быть здесь вы не знаете — тот уйдёт неожиданно)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Чего о профессии не рассказывают · 18 мин</span><span>17</span></div>
+</section>
+
+<section data-label="18 График: держит не сумма" data-screen-label="18" data-speaker-notes="График: 59-26-15. Смысл — большая часть полосы не про деньги." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail7 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:56px;line-height:1.06;letter-spacing:-0.01em;max-width:1500px">Держит не сумма, а ощущение, что тебя видят</h1>
+  <p style="margin:18px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB">опрос работников геймдева</p>
+  <div style="margin-top:62px;display:flex;height:170px;width:100%">
+    <div style="width:59%;background:#E0A458;display:flex;align-items:center;padding-left:36px;box-sizing:border-box"><span style="font-family:'Source Serif 4',Cambria,serif;font-size:76px;color:#12141A">59%</span></div>
+    <div style="width:26%;background:#3C424F;display:flex;align-items:center;padding-left:28px;box-sizing:border-box"><span style="font-family:'Source Serif 4',Cambria,serif;font-size:48px;color:#F2EFE9">26%</span></div>
+    <div style="width:15%;background:#242832;display:flex;align-items:center;padding-left:24px;box-sizing:border-box"><span style="font-family:'Source Serif 4',Cambria,serif;font-size:40px;color:#9AA0AB">15%</span></div>
+  </div>
+  <div style="margin-top:48px;display:flex;flex-direction:column;gap:26px;max-width:1600px">
+    <p style="margin:0;display:flex;gap:24px;align-items:flex-start;font-size:34px;line-height:1.24"><span style="flex:none;width:16px;height:16px;background:#E0A458;margin-top:17px"></span><span>59% видят в нематериальных бонусах заботу о себе, а не прибавку</span></p>
+    <p style="margin:0;display:flex;gap:24px;align-items:flex-start;font-size:29px;line-height:1.24;color:#C9C5BE"><span style="flex:none;width:16px;height:16px;background:#3C424F;margin-top:14px"></span><span>26% признают: энтузиазм от ДМС и мерча со временем проходит</span></p>
+    <p style="margin:0;display:flex;gap:24px;align-items:flex-start;font-size:29px;line-height:1.24;color:#C9C5BE"><span style="flex:none;width:16px;height:16px;background:#242832;margin-top:14px"></span><span>15% всерьёз относятся только к деньгам</span></p>
+  </div>
+  <p style="margin:36px 0 0;font-size:24px;color:#9AA0AB;font-style:italic">(исследование inboost gamedev, канал Boost InGame Job)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Чего о профессии не рассказывают · 18 мин</span><span>18</span></div>
+</section>
+
+<section data-label="19 Что ломает команду" data-screen-label="19" data-speaker-notes="Тревожный слайд. Спор о ресурсе, названный спором о людях." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail7 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em;color:#D96C5F">Что ломает команду</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1300px">конфликт почти никогда не про характеры</p>
+  <ul style="list-style:none;margin:64px 0 0;padding:0;display:flex;flex-direction:column;gap:42px;font-size:34px;line-height:1.26;max-width:1560px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:17px"></span><span>борьба за ограниченные ресурсы — время, люди, деньги</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:17px"></span><span>разное видение того, что вообще делаем</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:17px"></span><span>эго: интеграция личного в рабочее неизбежна</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#D96C5F;margin-top:17px"></span><span>у команды свой психотип: одна взрывается, другая молча саботирует</span></li>
+  </ul>
+  <p style="margin:44px 0 0;font-size:26px;line-height:1.3;color:#9AA0AB;font-style:italic;max-width:1400px">(спор о ресурсе, названный спором о людях, не решается никогда)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Чего о профессии не рассказывают · 18 мин</span><span>19</span></div>
+</section>
+
+<section data-label="20 Честно про эту работу" data-screen-label="20" data-speaker-notes="Кульминация. Медленно, с паузами. Последняя строка — главная." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:130px 140px 110px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail7 }}</div>
+  <h1 style="margin:0 0 76px;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:52px;line-height:1.06;letter-spacing:-0.01em;color:#9AA0AB">Честно про эту работу</h1>
+  <p style="margin:0 0 34px;font-family:'Source Serif 4',Cambria,serif;font-size:60px;line-height:1.14;max-width:1560px">вы будете работать с людьми, которых не выбирали</p>
+  <p style="margin:0 0 34px;font-family:'Source Serif 4',Cambria,serif;font-size:60px;line-height:1.14;max-width:1560px">над проектом, который будет меняться</p>
+  <p style="margin:0 0 68px;font-family:'Source Serif 4',Cambria,serif;font-size:60px;line-height:1.14;max-width:1560px">в сроки, в которые никто не верит</p>
+  <p style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:82px;line-height:1.1;letter-spacing:-0.015em;color:#E0A458;max-width:1620px">всё, что у вас есть, — насколько люди хотят прийти завтра</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Чего о профессии не рассказывают · 18 мин</span><span>20</span></div>
+</section>
+
+<section data-label="21 График: масштаб" data-screen-label="21" data-speaker-notes="Один процент. Числа вторичны — важно соотношение полос." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail8 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Масштаб</h1>
+  <div style="margin-top:64px">
+    <p style="margin:0 0 20px;font-size:32px;line-height:1.24">мир — около 190 млрд долларов в год, больше половины мобильные</p>
+    <div style="display:flex;height:150px;width:100%;border:2px solid #E0A458;box-sizing:border-box">
+      <div style="width:55%;background:#E0A458;display:flex;align-items:center;padding-left:34px;box-sizing:border-box"><span style="font-size:28px;color:#12141A;letter-spacing:0.04em">мобильные — больше половины</span></div>
+      <div style="width:45%;background:#8C6631;display:flex;align-items:center;justify-content:flex-end;padding-right:34px;box-sizing:border-box"><span style="font-family:'Source Serif 4',Cambria,serif;font-size:52px;color:#F2EFE9">≈ 190 млрд&nbsp;$</span></div>
+    </div>
+  </div>
+  <div style="margin-top:56px">
+    <p style="margin:0 0 20px;font-size:32px;line-height:1.24">Россия — около 200 млрд рублей, это примерно 1% мирового</p>
+    <div style="display:flex;align-items:center;gap:28px">
+      <div style="width:16px;height:150px;background:#E0A458;flex:none"></div>
+      <span style="font-family:'Source Serif 4',Cambria,serif;font-size:52px;color:#E0A458">1%</span>
+      <span style="font-size:28px;color:#9AA0AB">≈ 200 млрд ₽ ≈ 2,2 млрд $</span>
+    </div>
+  </div>
+  <p style="margin:52px 0 0;font-size:34px;line-height:1.24">игроков в мире — около 3,6 млрд</p>
+  <p style="margin:30px 0 0;font-size:24px;color:#9AA0AB;font-style:italic;max-width:1500px">(Newzoo 2025; по России — оценки аналитиков, разброс 180–200 млрд)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Масштаб: сколько всего денег в этом · 5 мин</span><span>21</span></div>
+</section>
+
+<section data-label="22 Правило на весь курс" data-screen-label="22" data-speaker-notes="Правило про источники. Пригодится на защитах ДЗ." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:120px 120px 96px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail8 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Правило на весь курс</h1>
+  <p style="margin:28px 0 0;font-family:'Source Serif 4',Cambria,serif;font-size:56px;line-height:1.14;color:#E0A458;max-width:1500px">цифра без источника и года не стоит ничего</p>
+  <ul style="list-style:none;margin:84px 0 0;padding:0;display:flex;flex-direction:column;gap:42px;font-size:36px;line-height:1.24;max-width:1500px">
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:18px"></span><span>источники расходятся на 10–15% за один и тот же год</span></li>
+    <li style="display:flex;gap:28px;align-items:flex-start"><span style="flex:none;width:14px;height:14px;background:#E0A458;margin-top:18px"></span><span>первый вопрос на защите — откуда данные</span></li>
+  </ul>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Масштаб: сколько всего денег в этом · 5 мин</span><span>22</span></div>
+</section>
+
+<section data-label="23 Как работаем" data-screen-label="23" data-speaker-notes="Организационное. Группы формируют сами, лидер присылает роли." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail9 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Как работаем</h1>
+  <ul style="list-style:none;margin:64px 0 0;padding:0;display:flex;flex-direction:column;gap:38px;font-size:33px;line-height:1.26;max-width:1560px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>15 занятий, вторники, экзамен в конце</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>домашние задания — групповые, 4 группы по 2–3 человека</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>защита на следующем занятии: 4 минуты питч, 2 на вопросы</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>состав групп выбираете сами, лидер присылает роли</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:17px"></span><span>пропустил защиту — отдельный питч в удобное обоим время</span></li>
+  </ul>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Как мы работаем и как я оцениваю · 5 мин</span><span>23</span></div>
+</section>
+
+<section data-label="24 Шкала оценок" data-screen-label="24" data-speaker-notes="Оценка за участие, а не за красивые слайды." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail9 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Шкала оценок</h1>
+  <p style="margin:20px 0 0;font-size:30px;line-height:1.3;color:#9AA0AB;max-width:1400px">оценка за ДЗ — участие человека, итог — среднее по всем</p>
+  <div style="margin-top:60px;display:flex;flex-direction:column;gap:34px;max-width:1620px">
+    <div style="display:flex;gap:34px;align-items:baseline;border-bottom:1px solid #262A33;padding-bottom:30px">
+      <span style="flex:none;width:150px;font-family:'Source Serif 4',Cambria,serif;font-size:46px;color:#E0A458">8–10</span>
+      <span style="font-size:31px;line-height:1.24">отлично: вёл подготовку или глубоко в неё погружался, питч подготовлен</span>
+    </div>
+    <div style="display:flex;gap:34px;align-items:baseline;border-bottom:1px solid #262A33;padding-bottom:30px">
+      <span style="flex:none;width:150px;font-family:'Source Serif 4',Cambria,serif;font-size:46px;color:#E0A458">5–7</span>
+      <span style="font-size:31px;line-height:1.24">хорошо: постоянное участие в подготовке и в питчах</span>
+    </div>
+    <div style="display:flex;gap:34px;align-items:baseline;border-bottom:1px solid #262A33;padding-bottom:30px">
+      <span style="flex:none;width:150px;font-family:'Source Serif 4',Cambria,serif;font-size:46px;color:#9AA0AB">3–4</span>
+      <span style="font-size:31px;line-height:1.24">удовлетворительно: редкое и неглубокое участие</span>
+    </div>
+    <div style="display:flex;gap:34px;align-items:baseline">
+      <span style="flex:none;width:150px;font-family:'Source Serif 4',Cambria,serif;font-size:46px;color:#9AA0AB">1–2</span>
+      <span style="font-size:31px;line-height:1.24">неудовлетворительно: не участвовал, игнорировал работу команды</span>
+    </div>
+  </div>
+  <p style="margin:36px 0 0;font-size:26px;color:#9AA0AB;font-style:italic;max-width:1500px">(перед своей частью питча каждый называет, что делал и в каком объёме)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Как мы работаем и как я оцениваю · 5 мин</span><span>24</span></div>
+</section>
+
+<section data-label="25 Домашнее задание" data-screen-label="25" data-speaker-notes="Задание на следующую неделю. Роли внутри группы обязательны." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:96px 120px;box-sizing:border-box;display:flex;flex-direction:column;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail10 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:60px;line-height:1.06;letter-spacing:-0.01em">Домашнее задание</h1>
+  <p style="margin:20px 0 0;font-family:'Source Serif 4',Cambria,serif;font-size:38px;line-height:1.2;color:#E0A458;max-width:1500px">вы — представители российских игровых компаний</p>
+  <ul style="list-style:none;margin:56px 0 0;padding:0;display:flex;flex-direction:column;gap:32px;font-size:32px;line-height:1.26;max-width:1600px">
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>четыре группы, каждая — одна компания: издатель, разработчик или аутсорс</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>вас позвали в Министерство цифрового развития</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>что просите, на каком основании, что это даст индустрии</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>внутри группы распределите роли: продюсер, геймдизайнер, продакт</span></li>
+    <li style="display:flex;gap:26px;align-items:flex-start"><span style="flex:none;width:13px;height:13px;background:#E0A458;margin-top:16px"></span><span>каждый говорит от своей роли</span></li>
+  </ul>
+  <p style="margin:40px 0 0;font-size:26px;color:#9AA0AB;font-style:italic;max-width:1500px">(презентация от команды, до 4 минут питч и 2 на вопросы)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Домашнее задание · 6 мин</span><span>25</span></div>
+</section>
+
+<section data-label="26 Что читать" data-screen-label="26" data-speaker-notes="Закрытие. Напомнить дату защиты — 8 сентября." style="background:#12141A;color:#F2EFE9;font-family:'IBM Plex Sans',Arial,sans-serif;padding:130px 120px 110px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;overflow:hidden">
+  <div style="position:absolute;top:52px;right:120px;display:flex;gap:9px">{{ rail10 }}</div>
+  <h1 style="margin:0;font-family:'Source Serif 4',Cambria,serif;font-weight:700;font-size:72px;line-height:1.06;letter-spacing:-0.015em">Что читать</h1>
+  <p style="margin:72px 0 0;display:flex;gap:30px;align-items:flex-start;font-size:46px;line-height:1.2;max-width:1560px"><span style="flex:none;width:16px;height:16px;background:#E0A458;margin-top:22px"></span><span>Сергей Галёнкин, «Маркетинг игр» — первые главы</span></p>
+  <p style="margin:88px 0 0;font-size:28px;color:#9AA0AB;font-style:italic">(защита домашнего задания — на следующем занятии, 8 сентября)</p>
+  <div style="position:absolute;left:120px;right:120px;bottom:44px;display:flex;justify-content:space-between;align-items:baseline;font-size:24px;letter-spacing:0.06em;color:#9AA0AB;border-top:1px solid #262A33;padding-top:20px"><span>Домашнее задание · 6 мин</span><span>26</span></div>
+</section>
+
+</x-import>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  rail(active) {
+    const cells = [];
+    for (let i = 1; i <= 10; i++) {
+      const bg = i === active ? '#E0A458' : i < active ? '#4A4F5A' : '#242832';
+      cells.push(React.createElement('span', { key: i, style: { width: 13, height: 13, background: bg } }));
+    }
+    return React.createElement('span', { style: { display: 'flex', gap: 9 } }, cells);
+  }
+  renderVals() {
+    const v = {};
+    for (let i = 1; i <= 10; i++) v['rail' + i] = this.rail(i);
+    return v;
+  }
+}
+</script>
+</body>
+</html>
